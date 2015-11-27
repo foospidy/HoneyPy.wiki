@@ -19,8 +19,11 @@ Plugins
 * **SmtpExim**
  * Medium interaction - tcp - Emulates an Exim SMTP server. Provides interaction with a subset of commands.
 * **TelnetDebian7**
+ * Medium interaction - tcp - Emulates a Debian Telnet service login prompt. Allows logins and provides a limited set of commands.
 * **TelnetUnix**
+ * Medium interaction - tcp - Emulates a Telnet service. Better Telnet emulation with Twisted library. Provides a broader set of commands using clilib (https://github.com/foospidy/clilib).
 * **TelnetWindows**
+ * Medium interaction - tcp - Emulates a Windows Telnet service login prompt. Allows logins and provides a limited set of commands.
 
 Loggers
 
