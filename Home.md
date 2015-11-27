@@ -1,6 +1,6 @@
 Welcome to the HoneyPy wiki!
 
-Plugins
+### Plugins
 
 * **Echo**
  * Low interaction - tcp - Echos back data sent by a connected clients.
@@ -25,8 +25,8 @@ Plugins
 * **TelnetWindows**
  * Medium interaction - tcp - Emulates a Windows Telnet service login prompt. Allows logins and provides a limited set of commands.
 
-Loggers
+### Loggers
 
 
-Mentions
+### Mentions
 Thanks to the ISC StormCast for mentioning HoneyPy, https://isc.sans.edu/podcastdetail.html?id=4755.
