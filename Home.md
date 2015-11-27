@@ -12,7 +12,9 @@ Plugins
  * Low interaction - tcp - For each instance of data sent by a connected client it returns the message specified in the `data` variable.
 * **MOTD_udp**
  * Low interaction - udp - For each instance of data sent by a connected client it returns the message specified in the `data` variable.
-
+* **NtpUdp**
+* **Random**
+* **SmtpExim**
 
 Loggers
 
