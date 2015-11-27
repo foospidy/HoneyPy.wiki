@@ -3,7 +3,13 @@ Welcome to the HoneyPy wiki!
 Plugins
 
 * Echo
- * Low interaction - tcp
+ * Low interaction - tcp - Echos back data sent by a connected clients.
+* Echo_udp
+ * Low interaction - tcp - Echos back data sent by a connected clients.
+* HashCountRandom
+ * Low interaction - tcp - For each instance of data sent by a connected client it increments a counter and returns a md5 hash of the count and some random data.
+* MOTD
+ * Low interaction - tcp -For each instance of data sent by a connected client it returns the message specified in the `data` variable.
 
 
 Loggers
