@@ -13,10 +13,11 @@ Plugins
 * **MOTD_udp**
  * Low interaction - udp - For each instance of data sent by a connected client it returns the message specified in the `data` variable.
 * **NtpUdp**
- * Low interaction - udp - Uses the ntpserver library to accept NTP requests, returns a packet with the current system time.
+ * Low interaction - udp - Accepts NTP requests, returns a packet with the current system time.
 * **Random**
  * Low interaction - tcp - For each instance of data sent by a connected client it returns some random data.
 * **SmtpExim**
+ * Medium interaction - tcp - Emulates an Exim SMTP server. Provides interaction with a subset of commands.
 * **TelnetDebian7**
 * **TelnetUnix**
 * **TelnetWindows**
