@@ -3,7 +3,7 @@ Welcome to the HoneyPy wiki!
 Plugins
 
 * Echo
-** Low interaction - tcp
+ * Low interaction - tcp
 
 
 Loggers
