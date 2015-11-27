@@ -15,6 +15,7 @@ Plugins
 * **NtpUdp**
  * Low interaction - udp - Uses the ntpserver library to accept NTP requests, returns a packet with the current system time.
 * **Random**
+ * Low interaction - tcp - For each instance of data sent by a connected client it returns some random data.
 * **SmtpExim**
 * **TelnetDebian7**
 * **TelnetUnix**
