@@ -2,6 +2,9 @@ Welcome to the HoneyPy wiki!
 
 Plugins
 
+* Echo
+** Low interaction - tcp
+
 
 Loggers
 
