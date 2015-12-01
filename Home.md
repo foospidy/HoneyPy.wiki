@@ -2,6 +2,8 @@ Welcome to the HoneyPy wiki!
 
 ### Plugins
 
+* **DnsUdp**
+ * Medium interaction - udp - Responds to DNS queries with a random ip address.
 * **Echo**
  * Low interaction - tcp - Echos back data sent by a connected clients.
 * **Echo_udp**
