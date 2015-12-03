@@ -28,7 +28,9 @@ Welcome to the HoneyPy wiki!
  * Medium interaction - tcp - Emulates a Windows Telnet service login prompt. Allows logins and provides a limited set of commands.
 
 ### Loggers
-
+* Log file
+* Twitter
+* HoneyDB
 
 ### Mentions
 Thanks to the ISC StormCast for mentioning HoneyPy, https://isc.sans.edu/podcastdetail.html?id=4755.
