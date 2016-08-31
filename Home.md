@@ -26,6 +26,8 @@ Welcome to the HoneyPy wiki!
  * Medium interaction - tcp - Emulates a Telnet service. Better Telnet emulation with Twisted library. Provides a broader set of commands using clilib (https://github.com/foospidy/clilib).
 * **TelnetWindows**
  * Medium interaction - tcp - Emulates a Windows Telnet service login prompt. Allows logins and provides a limited set of commands.
+* ** Web **
+ * Low interaction - tcp - A very simple web service that responds to any request with a 200 OK response code.
 
 ### Loggers
 * Log file
